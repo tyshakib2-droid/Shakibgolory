@@ -1,0 +1,16 @@
+{
+  "admin": {
+    "password": "b2126f0e4769d7c2923de1193459288381264344e98d1665ab876c0a90676fd8",
+    "is_admin": true,
+    "credits": 999999,
+    "guilds": [],
+    "created": 1796930412.1653183
+  },
+  "shakibislamh": {
+    "password": "cbab2c1879445f5aecacda9dbad7fe2854010052f42aa4f5130e4749081e399f",
+    "is_admin": false,
+    "credits": 20,
+    "guilds": [],
+    "created": 1796930412.2342587
+  }
+}
